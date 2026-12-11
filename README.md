@@ -1,4 +1,4 @@
-# gemini-in-chrome_localchat
+# Gemini in Chrome test tool
 
 A clean, Markdown-enabled HTML page for testing Google Chrome's built-in AI (Gemini Nano / Prompt API) locally.
 
